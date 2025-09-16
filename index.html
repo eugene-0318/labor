@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<style>
+@font-face {
+    font-family: 'Soonbatang';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_eight@1.0/SunBatang-Light.woff') format('woff');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Soonbatang';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_eight@1.0/SunBatang-Medium.woff') format('woff');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Soonbatang';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_eight@1.0/SunBatang-Bold.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+		body{font-family: Soonbatang;text-align: center; background: url(bg.png); background-size: cover; color: white;}
+		div{justify-items: center;align-items: center; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;}
+		img{width: 200px; padding: 10px;}
+
+		h1{font-size: 50px; font-weight: 700; padding: 20px;}
+		p{font-size: 15px; font-weight: 500;line-height: 160%; padding-bottom: 20px;}
+
+
+	</style>
+
+	<title>장르별 노동요 모음</title>
+</head>
+
+<body>
+	<h1>장르별 노동요 모음</h1>
+	<p>마감이 임박해 일을 서두르는 당신.<br>빠른 템포에 맞춰 마감 시간까지 달려 볼까요?</p>
+	<div>
+
+<audio id="rockmusic" src="brianstorm.mp3" ></audio>
+<audio id="classicmusic" src="zappaguri.mp3" ></audio>
+<audio id="kpopmusic" src="hit.mp3" ></audio>
+<audio id="popmusic" src="queen.mp3" ></audio>
+<audio id="trotmusic" src="scrooge.mp3" ></audio>
+<audio id="jpopmusic" src="doughnut.mp3" ></audio>
+<audio id="orientalmusic" src="geomuntoy.mp3" ></audio>
+<audio id="eemusic" src="ee.mp3" ></audio>
+<img id="rockbut" src="band.png">
+<img id="classicbut" src="classic.png">
+<img id="kpopbut" src="kpop.png">
+<img id="popbut" src="pop.png">
+<img id="trotbut" src="trot.png">
+<img id="jpopbut" src="jpop.png">
+<img id="orientalbut" src="korean.png">
+<img id="eebut" src="ee.png">
+
+<script>
+	let rockmusicPlayState = false;
+	rockbut.onclick = function(){
+		if (!rockmusicPlayState) {
+		rockmusic.play();
+		rockbut.style.filter = "invert(100%)"
+		rockmusicPlayState = true;
+	}else{rockmusic.pause();
+	rockbut.style.filter = "invert(0%)"
+	rockmusicPlayState = false;
+	}}
+
+	let classicmusicPlayState = false;
+	classicbut.onclick = function(){
+		if (!classicmusicPlayState) {
+		classicmusic.play();
+		classicbut.style.filter = "invert(100%)"
+		classicmusicPlayState = true;
+	}else{classicmusic.pause();
+	classicbut.style.filter = "invert(0%)"
+	classicmusicPlayState = false;
+	}}
+
+	let kpopmusicPlayState = false;
+	kpopbut.onclick = function(){
+		if (!kpopmusicPlayState) {
+		kpopmusic.play();
+		kpopbut.style.filter = "invert(100%)"
+		kpopmusicPlayState = true;
+	}else{kpopmusic.pause();
+	kpopbut.style.filter = "invert(0%)"
+	kpopmusicPlayState = false;
+	}}
+
+	let popmusicPlayState = false;
+	popbut.onclick = function(){
+		if (!popmusicPlayState) {
+		popmusic.play();
+		popbut.style.filter = "invert(100%)"
+		popmusicPlayState = true;
+	}else{popmusic.pause();
+	popbut.style.filter = "invert(0%)"
+	popmusicPlayState = false;
+	}}
+
+	let trotmusicPlayState = false;
+	trotbut.onclick = function(){
+		if (!trotmusicPlayState) {
+		trotmusic.play();
+		trotbut.style.filter = "invert(100%)"
+		trotmusicPlayState = true;
+	}else{trotmusic.pause();
+	trotbut.style.filter = "invert(0%)"
+	trotmusicPlayState = false;
+	}}
+
+	let jpopmusicPlayState = false;
+	jpopbut.onclick = function(){
+		if (!jpopmusicPlayState) {
+		jpopmusic.play();
+		jpopbut.style.filter = "invert(100%)"
+		jpopmusicPlayState = true;
+	}else{jpopmusic.pause();
+	jpopbut.style.filter = "invert(0%)"
+	jpopmusicPlayState = false;
+	}}
+
+	let orientalmusicPlayState = false;
+	orientalbut.onclick = function(){
+		if (!orientalmusicPlayState) {
+		orientalmusic.play();
+		orientalbut.style.filter = "invert(100%)"
+		orientalmusicPlayState = true;
+	}else{orientalmusic.pause();
+	orientalbut.style.filter = "invert(0%)"
+	orientalmusicPlayState = false;
+	}}
+
+	let eemusicPlayState = false;
+	eebut.onclick = function(){
+		if (!eemusicPlayState) {
+		eemusic.play();
+		eebut.style.filter = "invert(100%)"
+		eemusicPlayState = true;
+	}else{eemusic.pause();
+	eebut.style.filter = "invert(0%)"
+	eemusicPlayState = false;
+	}}
+
+</script>
+</div>
+
+</body>
+</html>
